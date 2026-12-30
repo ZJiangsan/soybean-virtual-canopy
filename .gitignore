@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+results/
+*.zip
+*.pt
+*.pth
+*.ckpt
+*.mov
+*.MOV
+.env
