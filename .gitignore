@@ -10,3 +10,4 @@ results/
 *.mov
 *.MOV
 .env
+screening_run/

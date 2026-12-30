@@ -1,0 +1,1 @@
+{"settings": {"checkpoint_sha256": "90610ee03dc4a8f54717ed4efb73a28b0e660edb32c2215861a212a58af53497", "score": 0.5, "mask_threshold": 0.5, "nms_threshold": 0.5, "input_scale": 1.0, "training_views": ["1", "2", "3", "8.18-1", "8.18-2", "frame_00042", "frame_00073"]}, "hash": "90610ee03dc4a8f54717ed4efb73a28b0e660edb32c2215861a212a58af53497"}
